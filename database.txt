@@ -1,0 +1,1143 @@
+-- table 1 created here
+create table patients(id int primary key,
+name varchar(50) not null,
+age int not null,
+gender varchar(10) not null,
+phone varchar(10) not null
+);
+-- 200 datas inserted here
+insert into patients values
+(1,'Arun Kumar',21,'Male','9876500001'),
+(2,'Priya Devi',22,'Female','9876500002'),
+(3,'Karthik Raj',23,'Male','9876500003'),
+(4,'Divya Sri',24,'Female','9876500004'),
+(5,'Vijay Kumar',25,'Male','9876500005'),
+(6,'Sneha',26,'Female','9876500006'),
+(7,'Rahul',27,'Male','9876500007'),
+(8,'Anitha',28,'Female','9876500008'),
+(9,'Suresh',29,'Male','9876500009'),
+(10,'Keerthana',30,'Female','9876500010'),
+(11,'Manoj',31,'Male','9876500011'),
+(12,'Pavithra',32,'Female','9876500012'),
+(13,'Ajith',33,'Male','9876500013'),
+(14,'Nivetha',34,'Female','9876500014'),
+(15,'Ramesh',35,'Male','9876500015'),
+(16,'Harini',36,'Female','9876500016'),
+(17,'Dinesh',37,'Male','9876500017'),
+(18,'Meena',38,'Female','9876500018'),
+(19,'Saravanan',39,'Male','9876500019'),
+(20,'Aishwarya',40,'Female','9876500020'),
+(21,'Lokesh',20,'Male','9876500021'),
+(22,'Reshma',21,'Female','9876500022'),
+(23,'Praveen',22,'Male','9876500023'),
+(24,'Swathi',23,'Female','9876500024'),
+(25,'Hari',24,'Male','9876500025'),
+(26,'Janani',25,'Female','9876500026'),
+(27,'Madhan',26,'Male','9876500027'),
+(28,'Deepika',27,'Female','9876500028'),
+(29,'Yogesh',28,'Male','9876500029'),
+(30,'Monika',29,'Female','9876500030'),
+(31,'Santhosh',30,'Male','9876500031'),
+(32,'Ranjani',31,'Female','9876500032'),
+(33,'Naveen',32,'Male','9876500033'),
+(34,'Gayathri',33,'Female','9876500034'),
+(35,'Kishore',34,'Male','9876500035'),
+(36,'Lavanya',35,'Female','9876500036'),
+(37,'Bharath',36,'Male','9876500037'),
+(38,'Shalini',37,'Female','9876500038'),
+(39,'Vignesh',38,'Male','9876500039'),
+(40,'Ramya',39,'Female','9876500040'),
+(41,'Ashwin',40,'Male','9876500041'),
+(42,'Preethi',41,'Female','9876500042'),
+(43,'Aravind',42,'Male','9876500043'),
+(44,'Sowmya',43,'Female','9876500044'),
+(45,'Gokul',44,'Male','9876500045'),
+(46,'Mahalakshmi',45,'Female','9876500046'),
+(47,'Rohit',46,'Male','9876500047'),
+(48,'Akshaya',47,'Female','9876500048'),
+(49,'Nithin',48,'Male','9876500049'),
+(50,'Bhavani',49,'Female','9876500050'),
+(51,'Arjun',20,'Male','9876500051'),
+(52,'Kavya',21,'Female','9876500052'),
+(53,'Prakash',22,'Male','9876500053'),
+(54,'Varsha',23,'Female','9876500054'),
+(55,'Sathish',24,'Male','9876500055'),
+(56,'Ishwarya',25,'Female','9876500056'),
+(57,'Mithun',26,'Male','9876500057'),
+(58,'Rekha',27,'Female','9876500058'),
+(59,'Abishek',28,'Male','9876500059'),
+(60,'Hemalatha',29,'Female','9876500060'),
+(61,'Kavin',30,'Male','9876500061'),
+(62,'Sanjana',31,'Female','9876500062'),
+(63,'Murali',32,'Male','9876500063'),
+(64,'Thenmozhi',33,'Female','9876500064'),
+(65,'Jeeva',34,'Male','9876500065'),
+(66,'Nandhini',35,'Female','9876500066'),
+(67,'Surya',36,'Male','9876500067'),
+(68,'Priyanka',37,'Female','9876500068'),
+(69,'Vinoth',38,'Male','9876500069'),
+(70,'Anu',39,'Female','9876500070'),
+(71,'Charles',40,'Male','9876500071'),
+(72,'Ritika',41,'Female','9876500072'),
+(73,'Daniel',42,'Male','9876500073'),
+(74,'Sathya',43,'Female','9876500074'),
+(75,'Kiran',44,'Male','9876500075'),
+(76,'Mounika',45,'Female','9876500076'),
+(77,'Naren',46,'Male','9876500077'),
+(78,'Oviya',47,'Female','9876500078'),
+(79,'Prithvi',48,'Male','9876500079'),
+(80,'Roshini',49,'Female','9876500080'),
+(81,'Sam',20,'Male','9876500081'),
+(82,'Tharani',21,'Female','9876500082'),
+(83,'Udhay',22,'Male','9876500083'),
+(84,'Vaishnavi',23,'Female','9876500084'),
+(85,'Wasim',24,'Male','9876500085'),
+(86,'Yamuna',25,'Female','9876500086'),
+(87,'Zubair',26,'Male','9876500087'),
+(88,'Abarna',27,'Female','9876500088'),
+(89,'Balaji',28,'Male','9876500089'),
+(90,'Chitra',29,'Female','9876500090'),
+(91,'Dev',30,'Male','9876500091'),
+(92,'Ezhil',31,'Female','9876500092'),
+(93,'Farook',32,'Male','9876500093'),
+(94,'Geetha',33,'Female','9876500094'),
+(95,'Hariharan',34,'Male','9876500095'),
+(96,'Indhu',35,'Female','9876500096'),
+(97,'Jagan',36,'Male','9876500097'),
+(98,'Kala',37,'Female','9876500098'),
+(99,'Leo',38,'Male','9876500099'),
+(100,'Mithra',39,'Female','9876500100'),
+(101,'Nikhil',40,'Male','9876500101'),
+(102,'Pooja',41,'Female','9876500102'),
+(103,'Qadir',42,'Male','9876500103'),
+(104,'Raji',43,'Female','9876500104'),
+(105,'Selvam',44,'Male','9876500105'),
+(106,'Tamilarasi',45,'Female','9876500106'),
+(107,'Umesh',46,'Male','9876500107'),
+(108,'Vasuki',47,'Female','9876500108'),
+(109,'Wilson',48,'Male','9876500109'),
+(110,'Yalini',49,'Female','9876500110'),
+(111,'Adithya',20,'Male','9876500111'),
+(112,'Bhuvana',21,'Female','9876500112'),
+(113,'Chandru',22,'Male','9876500113'),
+(114,'Dharani',23,'Female','9876500114'),
+(115,'Elango',24,'Male','9876500115'),
+(116,'Fathima',25,'Female','9876500116'),
+(117,'Ganesh',26,'Male','9876500117'),
+(118,'Hema',27,'Female','9876500118'),
+(119,'Imran',28,'Male','9876500119'),
+(120,'Jothi',29,'Female','9876500120'),
+(121,'Kamal',30,'Male','9876500121'),
+(122,'Latha',31,'Female','9876500122'),
+(123,'Mohan',32,'Male','9876500123'),
+(124,'Nisha',33,'Female','9876500124'),
+(125,'Omprakash',34,'Male','9876500125'),
+(126,'Pavani',35,'Female','9876500126'),
+(127,'Raghu',36,'Male','9876500127'),
+(128,'Sindhu',37,'Female','9876500128'),
+(129,'Tharun',38,'Male','9876500129'),
+(130,'Uma',39,'Female','9876500130'),
+(131,'Vasu',40,'Male','9876500131'),
+(132,'Windhiya',41,'Female','9876500132'),
+(133,'Xavier',42,'Male','9876500133'),
+(134,'Yogalakshmi',43,'Female','9876500134'),
+(135,'Zaheer',44,'Male','9876500135'),
+(136,'Amritha',45,'Female','9876500136'),
+(137,'Bala',46,'Male','9876500137'),
+(138,'Charulatha',47,'Female','9876500138'),
+(139,'Dharshan',48,'Male','9876500139'),
+(140,'Esther',49,'Female','9876500140'),
+(141,'Felix',20,'Male','9876500141'),
+(142,'Gowri',21,'Female','9876500142'),
+(143,'Harish',22,'Male','9876500143'),
+(144,'Ilakkiya',23,'Female','9876500144'),
+(145,'Jeevan',24,'Male','9876500145'),
+(146,'Kowsalya',25,'Female','9876500146'),
+(147,'Logan',26,'Male','9876500147'),
+(148,'Malini',27,'Female','9876500148'),
+(149,'Naveena',28,'Female','9876500149'),
+(150,'Pranav',29,'Male','9876500150'),
+(151,'Rakesh',30,'Male','9876500151'),
+(152,'Sharmila',31,'Female','9876500152'),
+(153,'Tamilselvan',32,'Male','9876500153'),
+(154,'Usha',33,'Female','9876500154'),
+(155,'Varun',34,'Male','9876500155'),
+(156,'Yashika',35,'Female','9876500156'),
+(157,'Ahamed',36,'Male','9876500157'),
+(158,'Bhargavi',37,'Female','9876500158'),
+(159,'Cyril',38,'Male','9876500159'),
+(160,'Devi',39,'Female','9876500160'),
+(161,'Eswar',40,'Male','9876500161'),
+(162,'Farzana',41,'Female','9876500162'),
+(163,'Girish',42,'Male','9876500163'),
+(164,'Haritha',43,'Female','9876500164'),
+(165,'Iniyan',44,'Male','9876500165'),
+(166,'Janaki',45,'Female','9876500166'),
+(167,'Karthi',46,'Male','9876500167'),
+(168,'Lincy',47,'Female','9876500168'),
+(169,'Mukesh',48,'Male','9876500169'),
+(170,'Narmadha',49,'Female','9876500170'),
+(171,'Pradeep',20,'Male','9876500171'),
+(172,'Queeny',21,'Female','9876500172'),
+(173,'Ranjith',22,'Male','9876500173'),
+(174,'Shobana',23,'Female','9876500174'),
+(175,'Thiru',24,'Male','9876500175'),
+(176,'Urmila',25,'Female','9876500176'),
+(177,'Vimal',26,'Male','9876500177'),
+(178,'Wincy',27,'Female','9876500178'),
+(179,'Yuvan',28,'Male','9876500179'),
+(180,'Asha',29,'Female','9876500180'),
+(181,'Benson',30,'Male','9876500181'),
+(182,'Celine',31,'Female','9876500182'),
+(183,'Dilip',32,'Male','9876500183'),
+(184,'Evangeline',33,'Female','9876500184'),
+(185,'Francis',34,'Male','9876500185'),
+(186,'Grace',35,'Female','9876500186'),
+(187,'Hari Krishna',36,'Male','9876500187'),
+(188,'Irene',37,'Female','9876500188'),
+(189,'Jerin',38,'Male','9876500189'),
+(190,'Komathi',39,'Female','9876500190'),
+(191,'Lokanath',40,'Male','9876500191'),
+(192,'Madhavi',41,'Female','9876500192'),
+(193,'Nandha',42,'Male','9876500193'),
+(194,'Olivia',43,'Female','9876500194'),
+(195,'Prabhu',44,'Male','9876500195'),
+(196,'Queen',45,'Female','9876500196'),
+(197,'Ravi',46,'Male','9876500197'),
+(198,'Sangeetha',47,'Female','9876500198'),
+(199,'Tamil',48,'Male','9876500199'),
+(200,'Uma Maheshwari',49,'Female','9876500200');
+
+select * from patients;
+
+-- table 2 doctors created here
+create table doctors(id int primary key,
+name varchar(50) not null,
+specialization varchar(50) not null,
+experience int not null);
+-- 50 datas inserted here
+insert into doctors values
+(1,'Dr. Arun','Cardiologist',5),
+(2,'Dr. Priya','Neurologist',7),
+(3,'Dr. Karthik','Orthopedic',4),
+(4,'Dr. Divya','Dermatologist',6),
+(5,'Dr. Vijay','Pediatrician',8),
+(6,'Dr. Sneha','Gynecologist',3),
+(7,'Dr. Rahul','ENT Specialist',5),
+(8,'Dr. Anitha','Psychiatrist',9),
+(9,'Dr. Suresh','General Physician',10),
+(10,'Dr. Keerthana','Dentist',4),
+(11,'Dr. Manoj','Cardiologist',6),
+(12,'Dr. Pavithra','Neurologist',7),
+(13,'Dr. Ajith','Orthopedic',5),
+(14,'Dr. Nivetha','Dermatologist',8),
+(15,'Dr. Ramesh','Pediatrician',12),
+(16,'Dr. Harini','Gynecologist',6),
+(17,'Dr. Dinesh','ENT Specialist',4),
+(18,'Dr. Meena','Psychiatrist',7),
+(19,'Dr. Saravanan','General Physician',15),
+(20,'Dr. Aishwarya','Dentist',5),
+(21,'Dr. Lokesh','Cardiologist',9),
+(22,'Dr. Reshma','Neurologist',11),
+(23,'Dr. Praveen','Orthopedic',7),
+(24,'Dr. Swathi','Dermatologist',6),
+(25,'Dr. Hari','Pediatrician',8),
+(26,'Dr. Janani','Gynecologist',10),
+(27,'Dr. Madhan','ENT Specialist',5),
+(28,'Dr. Deepika','Psychiatrist',9),
+(29,'Dr. Yogesh','General Physician',13),
+(30,'Dr. Monika','Dentist',6),
+(31,'Dr. Santhosh','Cardiologist',4),
+(32,'Dr. Ranjani','Neurologist',12),
+(33,'Dr. Naveen','Orthopedic',5),
+(34,'Dr. Gayathri','Dermatologist',7),
+(35,'Dr. Kishore','Pediatrician',9),
+(36,'Dr. Lavanya','Gynecologist',8),
+(37,'Dr. Bharath','ENT Specialist',3),
+(38,'Dr. Shalini','Psychiatrist',10),
+(39,'Dr. Vignesh','General Physician',14),
+(40,'Dr. Ramya','Dentist',5),
+(41,'Dr. Ashwin','Cardiologist',6),
+(42,'Dr. Preethi','Neurologist',8),
+(43,'Dr. Aravind','Orthopedic',7),
+(44,'Dr. Sowmya','Dermatologist',4),
+(45,'Dr. Gokul','Pediatrician',11),
+(46,'Dr. Mahalakshmi','Gynecologist',9),
+(47,'Dr. Rohit','ENT Specialist',6),
+(48,'Dr. Akshaya','Psychiatrist',8),
+(49,'Dr. Nithin','General Physician',12),
+(50,'Dr. Bhavani','Dentist',7);
+
+select * from doctors;
+
+-- table 3 departments created here
+create table departments(id int primary key,
+name varchar(50) not null,
+floor_no int not null,
+block_name varchar(30) not null);
+
+-- 20 datas inserted here
+insert into departments values
+(1,'Cardiology',1,'Block A'),
+(2,'Neurology',2,'Block B'),
+(3,'Orthopedics',3,'Block C'),
+(4,'Dermatology',2,'Block A'),
+(5,'Pediatrics',1,'Block D'),
+(6,'Gynecology',4,'Block B'),
+(7,'ENT',3,'Block C'),
+(8,'Psychiatry',5,'Block D'),
+(9,'General Medicine',1,'Block A'),
+(10,'Dentistry',2,'Block B'),
+(11,'Radiology',3,'Block D'),
+(12,'Oncology',4,'Block C'),
+(13,'Urology',5,'Block A'),
+(14,'Nephrology',2,'Block D'),
+(15,'Pulmonology',3,'Block B'),
+(16,'Gastroenterology',4,'Block A'),
+(17,'Emergency Care',1,'Block C'),
+(18,'Physiotherapy',2,'Block D'),
+(19,'Anesthesiology',3,'Block A'),
+(20,'ICU',5,'Block B');
+
+select * from departments;
+
+-- table 4 doctors_department created here
+create table doctor_department(id int primary key,
+doctor_id int,
+department_id int,
+constraint doctor_id_fk foreign key(doctor_id) references doctors(id),
+constraint department_id_fk foreign key(department_id) references departments(id));
+--50 datas inserted here
+insert into doctor_department values
+(1,1,1),
+(2,2,2),
+(3,3,3),
+(4,4,4),
+(5,5,5),
+(6,6,6),
+(7,7,7),
+(8,8,8),
+(9,9,9),
+(10,10,10),
+(11,11,1),
+(12,12,2),
+(13,13,3),
+(14,14,4),
+(15,15,5),
+(16,16,6),
+(17,17,7),
+(18,18,8),
+(19,19,9),
+(20,20,10),
+(21,21,1),
+(22,22,2),
+(23,23,3),
+(24,24,4),
+(25,25,5),
+(26,26,6),
+(27,27,7),
+(28,28,8),
+(29,29,9),
+(30,30,10),
+(31,31,1),
+(32,32,2),
+(33,33,3),
+(34,34,4),
+(35,35,5),
+(36,36,6),
+(37,37,7),
+(38,38,8),
+(39,39,9),
+(40,40,10),
+(41,41,1),
+(42,42,2),
+(43,43,3),
+(44,44,4),
+(45,45,5),
+(46,46,6),
+(47,47,7),
+(48,48,8),
+(49,49,9),
+(50,50,10);
+
+select * from doctor_department;
+
+-- table 5 appointments created here
+create table appointments(id int primary key,
+patient_id int,
+doctor_id int,
+appointment_date date not null,
+status varchar(30) not null,
+constraint patient_id_fk foreign key(patient_id) references patients(id),
+constraint doctor_id_fk foreign key(doctor_id) references doctors(id));
+---100 datas inserted here
+insert into appointments values
+(1,1,1,'2026-05-01','Completed'),
+(2,2,1,'2026-05-01','Pending'),
+(3,3,1,'2026-05-02','Completed'),
+(4,4,1,'2026-05-02','Cancelled'),
+(5,5,2,'2026-05-03','Completed'),
+(6,6,2,'2026-05-03','Pending'),
+(7,7,2,'2026-05-04','Completed'),
+(8,8,2,'2026-05-04','Cancelled'),
+(9,9,3,'2026-05-05','Pending'),
+(10,10,3,'2026-05-05','Completed'),
+(11,11,3,'2026-05-06','Completed'),
+(12,12,3,'2026-05-06','Pending'),
+(13,13,4,'2026-05-07','Completed'),
+(14,14,4,'2026-05-07','Cancelled'),
+(15,15,4,'2026-05-08','Completed'),
+(16,16,4,'2026-05-08','Pending'),
+(17,17,5,'2026-05-09','Completed'),
+(18,18,5,'2026-05-09','Cancelled'),
+(19,19,5,'2026-05-10','Pending'),
+(20,20,5,'2026-05-10','Completed'),
+(21,21,6,'2026-05-11','Completed'),
+(22,22,6,'2026-05-11','Pending'),
+(23,23,6,'2026-05-12','Completed'),
+(24,24,6,'2026-05-12','Cancelled'),
+(25,25,7,'2026-05-13','Completed'),
+(26,26,7,'2026-05-13','Pending'),
+(27,27,7,'2026-05-14','Completed'),
+(28,28,7,'2026-05-14','Cancelled'),
+(29,29,8,'2026-05-15','Pending'),
+(30,30,8,'2026-05-15','Completed'),
+(31,31,8,'2026-05-16','Completed'),
+(32,32,8,'2026-05-16','Pending'),
+(33,33,9,'2026-05-17','Completed'),
+(34,34,9,'2026-05-17','Cancelled'),
+(35,35,9,'2026-05-18','Completed'),
+(36,36,9,'2026-05-18','Pending'),
+(37,37,10,'2026-05-19','Completed'),
+(38,38,10,'2026-05-19','Cancelled'),
+(39,39,10,'2026-05-20','Pending'),
+(40,40,10,'2026-05-20','Completed'),
+(41,41,1,'2026-05-21','Completed'),
+(42,42,2,'2026-05-21','Pending'),
+(43,43,3,'2026-05-22','Completed'),
+(44,44,4,'2026-05-22','Cancelled'),
+(45,45,5,'2026-05-23','Completed'),
+(46,46,6,'2026-05-23','Pending'),
+(47,47,7,'2026-05-24','Completed'),
+(48,48,8,'2026-05-24','Cancelled'),
+(49,49,9,'2026-05-25','Pending'),
+(50,50,10,'2026-05-25','Completed'),
+(51,51,1,'2026-05-26','Completed'),
+(52,52,1,'2026-05-26','Pending'),
+(53,53,2,'2026-05-27','Completed'),
+(54,54,2,'2026-05-27','Cancelled'),
+(55,55,3,'2026-05-28','Completed'),
+(56,56,3,'2026-05-28','Pending'),
+(57,57,4,'2026-05-29','Completed'),
+(58,58,4,'2026-05-29','Cancelled'),
+(59,59,5,'2026-05-30','Pending'),
+(60,60,5,'2026-05-30','Completed'),
+(61,61,6,'2026-05-31','Completed'),
+(62,62,6,'2026-05-31','Pending'),
+(63,63,7,'2026-06-01','Completed'),
+(64,64,7,'2026-06-01','Cancelled'),
+(65,65,8,'2026-06-02','Completed'),
+(66,66,8,'2026-06-02','Pending'),
+(67,67,9,'2026-06-03','Completed'),
+(68,68,9,'2026-06-03','Cancelled'),
+(69,69,10,'2026-06-04','Pending'),
+(70,70,10,'2026-06-04','Completed'),
+(71,71,1,'2026-06-05','Completed'),
+(72,72,2,'2026-06-05','Pending'),
+(73,73,3,'2026-06-06','Completed'),
+(74,74,4,'2026-06-06','Cancelled'),
+(75,75,5,'2026-06-07','Completed'),
+(76,76,6,'2026-06-07','Pending'),
+(77,77,7,'2026-06-08','Completed'),
+(78,78,8,'2026-06-08','Cancelled'),
+(79,79,9,'2026-06-09','Pending'),
+(80,80,10,'2026-06-09','Completed'),
+(81,81,1,'2026-06-10','Completed'),
+(82,82,2,'2026-06-10','Pending'),
+(83,83,3,'2026-06-11','Completed'),
+(84,84,4,'2026-06-11','Cancelled'),
+(85,85,5,'2026-06-12','Completed'),
+(86,86,6,'2026-06-12','Pending'),
+(87,87,7,'2026-06-13','Completed'),
+(88,88,8,'2026-06-13','Cancelled'),
+(89,89,9,'2026-06-14','Pending'),
+(90,90,10,'2026-06-14','Completed'),
+(91,91,1,'2026-06-15','Completed'),
+(92,92,2,'2026-06-15','Pending'),
+(93,93,3,'2026-06-16','Completed'),
+(94,94,4,'2026-06-16','Cancelled'),
+(95,95,5,'2026-06-17','Completed'),
+(96,96,6,'2026-06-17','Pending'),
+(97,97,7,'2026-06-18','Completed'),
+(98,98,8,'2026-06-18','Cancelled'),
+(99,99,9,'2026-06-19','Pending'),
+(100,100,10,'2026-06-19','Completed');
+
+select * from appointments;
+
+-- table 6 rooms created here
+create table rooms(id int primary key,
+room_type varchar(30) not null,
+room_charge decimal(10,2) not null,
+availability varchar(20) not null);
+
+-- 60 datas inserted here
+insert into rooms values
+(1,'General Ward',1500.00,'Available'),
+(2,'Private Room',3000.00,'Occupied'),
+(3,'ICU',7000.00,'Available'),
+(4,'Deluxe Room',5000.00,'Occupied'),
+(5,'Semi Private',2500.00,'Available'),
+(6,'General Ward',1500.00,'Occupied'),
+(7,'Private Room',3000.00,'Available'),
+(8,'ICU',7000.00,'Occupied'),
+(9,'Deluxe Room',5000.00,'Available'),
+(10,'Semi Private',2500.00,'Occupied'),
+(11,'General Ward',1500.00,'Available'),
+(12,'Private Room',3000.00,'Occupied'),
+(13,'ICU',7000.00,'Available'),
+(14,'Deluxe Room',5000.00,'Occupied'),
+(15,'Semi Private',2500.00,'Available'),
+(16,'General Ward',1500.00,'Occupied'),
+(17,'Private Room',3000.00,'Available'),
+(18,'ICU',7000.00,'Occupied'),
+(19,'Deluxe Room',5000.00,'Available'),
+(20,'Semi Private',2500.00,'Occupied'),
+(21,'General Ward',1500.00,'Available'),
+(22,'Private Room',3000.00,'Occupied'),
+(23,'ICU',7000.00,'Available'),
+(24,'Deluxe Room',5000.00,'Occupied'),
+(25,'Semi Private',2500.00,'Available'),
+(26,'General Ward',1500.00,'Occupied'),
+(27,'Private Room',3000.00,'Available'),
+(28,'ICU',7000.00,'Occupied'),
+(29,'Deluxe Room',5000.00,'Available'),
+(30,'Semi Private',2500.00,'Occupied'),
+(31,'General Ward',1500.00,'Available'),
+(32,'Private Room',3000.00,'Occupied'),
+(33,'ICU',7000.00,'Available'),
+(34,'Deluxe Room',5000.00,'Occupied'),
+(35,'Semi Private',2500.00,'Available'),
+(36,'General Ward',1500.00,'Occupied'),
+(37,'Private Room',3000.00,'Available'),
+(38,'ICU',7000.00,'Occupied'),
+(39,'Deluxe Room',5000.00,'Available'),
+(40,'Semi Private',2500.00,'Occupied'),
+(41,'General Ward',1500.00,'Available'),
+(42,'Private Room',3000.00,'Occupied'),
+(43,'ICU',7000.00,'Available'),
+(44,'Deluxe Room',5000.00,'Occupied'),
+(45,'Semi Private',2500.00,'Available'),
+(46,'General Ward',1500.00,'Occupied'),
+(47,'Private Room',3000.00,'Available'),
+(48,'ICU',7000.00,'Occupied'),
+(49,'Deluxe Room',5000.00,'Available'),
+(50,'Semi Private',2500.00,'Occupied'),
+(51,'General Ward',1500.00,'Available'),
+(52,'Private Room',3000.00,'Occupied'),
+(53,'ICU',7000.00,'Available'),
+(54,'Deluxe Room',5000.00,'Occupied'),
+(55,'Semi Private',2500.00,'Available'),
+(56,'General Ward',1500.00,'Occupied'),
+(57,'Private Room',3000.00,'Available'),
+(58,'ICU',7000.00,'Occupied'),
+(59,'Deluxe Room',5000.00,'Available'),
+(60,'Semi Private',2500.00,'Occupied');
+
+select * from rooms;
+
+-- table 7 admission created here
+create table admissions(id int primary key,
+patient_id int,
+room_id int,
+admission_date date not null,
+discharge_date date,
+constraint a_patient_id_fk foreign key(patient_id) references patients(id),
+constraint a_room_id_fk foreign key(room_id) references rooms(id));
+
+-- 100 datas inserted here
+insert into admissions values
+(1,1,1,'2026-05-01','2026-05-05'),
+(2,2,2,'2026-05-01','2026-05-04'),
+(3,3,3,'2026-05-02',null),
+(4,4,4,'2026-05-02','2026-05-06'),
+(5,5,5,'2026-05-03','2026-05-07'),
+(6,6,6,'2026-05-03',null),
+(7,7,7,'2026-05-04','2026-05-08'),
+(8,8,8,'2026-05-04','2026-05-09'),
+(9,9,9,'2026-05-05',null),
+(10,10,10,'2026-05-05','2026-05-10'),
+(11,11,11,'2026-05-06','2026-05-12'),
+(12,12,12,'2026-05-06',null),
+(13,13,13,'2026-05-07','2026-05-11'),
+(14,14,14,'2026-05-07','2026-05-13'),
+(15,15,15,'2026-05-08',null),
+(16,16,16,'2026-05-08','2026-05-14'),
+(17,17,17,'2026-05-09','2026-05-15'),
+(18,18,18,'2026-05-09',null),
+(19,19,19,'2026-05-10','2026-05-16'),
+(20,20,20,'2026-05-10','2026-05-17'),
+(21,21,21,'2026-05-11',null),
+(22,22,22,'2026-05-11','2026-05-18'),
+(23,23,23,'2026-05-12','2026-05-19'),
+(24,24,24,'2026-05-12',null),
+(25,25,25,'2026-05-13','2026-05-20'),
+(26,26,26,'2026-05-13','2026-05-21'),
+(27,27,27,'2026-05-14',null),
+(28,28,28,'2026-05-14','2026-05-22'),
+(29,29,29,'2026-05-15','2026-05-23'),
+(30,30,30,'2026-05-15',null),
+(31,31,31,'2026-05-16','2026-05-24'),
+(32,32,32,'2026-05-16','2026-05-25'),
+(33,33,33,'2026-05-17',null),
+(34,34,34,'2026-05-17','2026-05-26'),
+(35,35,35,'2026-05-18','2026-05-27'),
+(36,36,36,'2026-05-18',null),
+(37,37,37,'2026-05-19','2026-05-28'),
+(38,38,38,'2026-05-19','2026-05-29'),
+(39,39,39,'2026-05-20',null),
+(40,40,40,'2026-05-20','2026-05-30'),
+(41,41,41,'2026-05-21','2026-05-31'),
+(42,42,42,'2026-05-21',null),
+(43,43,43,'2026-05-22','2026-06-01'),
+(44,44,44,'2026-05-22','2026-06-02'),
+(45,45,45,'2026-05-23',null),
+(46,46,46,'2026-05-23','2026-06-03'),
+(47,47,47,'2026-05-24','2026-06-04'),
+(48,48,48,'2026-05-24',null),
+(49,49,49,'2026-05-25','2026-06-05'),
+(50,50,50,'2026-05-25','2026-06-06'),
+(51,51,51,'2026-05-26',null),
+(52,52,52,'2026-05-26','2026-06-07'),
+(53,53,53,'2026-05-27','2026-06-08'),
+(54,54,54,'2026-05-27',null),
+(55,55,55,'2026-05-28','2026-06-09'),
+(56,56,56,'2026-05-28','2026-06-10'),
+(57,57,57,'2026-05-29',null),
+(58,58,58,'2026-05-29','2026-06-11'),
+(59,59,59,'2026-05-30','2026-06-12'),
+(60,60,60,'2026-05-30',null),
+(61,61,1,'2026-06-01','2026-06-05'),
+(62,62,2,'2026-06-01',null),
+(63,63,3,'2026-06-02','2026-06-06'),
+(64,64,4,'2026-06-02','2026-06-07'),
+(65,65,5,'2026-06-03',null),
+(66,66,6,'2026-06-03','2026-06-08'),
+(67,67,7,'2026-06-04','2026-06-09'),
+(68,68,8,'2026-06-04',null),
+(69,69,9,'2026-06-05','2026-06-10'),
+(70,70,10,'2026-06-05','2026-06-11'),
+(71,71,11,'2026-06-06',null),
+(72,72,12,'2026-06-06','2026-06-12'),
+(73,73,13,'2026-06-07','2026-06-13'),
+(74,74,14,'2026-06-07',null),
+(75,75,15,'2026-06-08','2026-06-14'),
+(76,76,16,'2026-06-08','2026-06-15'),
+(77,77,17,'2026-06-09',null),
+(78,78,18,'2026-06-09','2026-06-16'),
+(79,79,19,'2026-06-10','2026-06-17'),
+(80,80,20,'2026-06-10',null),
+(81,81,21,'2026-06-11','2026-06-18'),
+(82,82,22,'2026-06-11','2026-06-19'),
+(83,83,23,'2026-06-12',null),
+(84,84,24,'2026-06-12','2026-06-20'),
+(85,85,25,'2026-06-13','2026-06-21'),
+(86,86,26,'2026-06-13',null),
+(87,87,27,'2026-06-14','2026-06-22'),
+(88,88,28,'2026-06-14','2026-06-23'),
+(89,89,29,'2026-06-15',null),
+(90,90,30,'2026-06-15','2026-06-24'),
+(91,91,31,'2026-06-16','2026-06-25'),
+(92,92,32,'2026-06-16',null),
+(93,93,33,'2026-06-17','2026-06-26'),
+(94,94,34,'2026-06-17','2026-06-27'),
+(95,95,35,'2026-06-18',null),
+(96,96,36,'2026-06-18','2026-06-28'),
+(97,97,37,'2026-06-19','2026-06-29'),
+(98,98,38,'2026-06-19',null),
+(99,99,39,'2026-06-20','2026-06-30'),
+(100,100,40,'2026-06-20',null);
+
+select * from admissions;
+
+-- table 8 medicines created here
+create table medicines(id int primary key,
+medicine_name varchar(50) not null,
+price decimal(10,2) not null,
+stock int not null);
+
+-- 50 datas inserted here
+insert into medicines values
+(1,'Paracetamol',25.00,200),
+(2,'Amoxicillin',80.00,150),
+(3,'Cetirizine',15.00,180),
+(4,'Dolo 650',35.00,250),
+(5,'Azithromycin',120.00,100),
+(6,'Metformin',60.00,170),
+(7,'Ibuprofen',40.00,190),
+(8,'Omeprazole',55.00,160),
+(9,'Cough Syrup',90.00,140),
+(10,'Vitamin C',30.00,300),
+(11,'Insulin',450.00,80),
+(12,'Aspirin',20.00,220),
+(13,'Calcium Tablet',75.00,130),
+(14,'ORS Powder',18.00,260),
+(15,'Antacid Syrup',65.00,120),
+(16,'Pain Relief Spray',150.00,90),
+(17,'Eye Drops',95.00,110),
+(18,'Nasal Spray',130.00,85),
+(19,'Hand Sanitizer',50.00,200),
+(20,'Bandage Roll',40.00,170),
+(21,'Thermometer',250.00,60),
+(22,'BP Tablet',140.00,100),
+(23,'Diabetes Tablet',160.00,95),
+(24,'Zinc Tablet',45.00,180),
+(25,'Iron Supplement',70.00,150),
+(26,'Antibiotic Cream',85.00,140),
+(27,'Glucose Powder',55.00,210),
+(28,'Protein Powder',550.00,40),
+(29,'Liver Tonic',125.00,75),
+(30,'Vitamin D',90.00,160),
+(31,'Multivitamin',110.00,145),
+(32,'Cold Tablet',35.00,230),
+(33,'Fever Syrup',60.00,175),
+(34,'Pain Killer',95.00,150),
+(35,'Allergy Tablet',45.00,165),
+(36,'Skin Ointment',85.00,120),
+(37,'Antiseptic Liquid',70.00,140),
+(38,'Injection Kit',350.00,50),
+(39,'Nebulizer Medicine',240.00,65),
+(40,'Heart Tablet',180.00,90),
+(41,'Kidney Care Tablet',220.00,70),
+(42,'Asthma Inhaler',480.00,55),
+(43,'Thyroid Tablet',130.00,105),
+(44,'Digestive Syrup',75.00,135),
+(45,'Sleep Tablet',160.00,80),
+(46,'Energy Drink Powder',95.00,115),
+(47,'Blood Sugar Strip',600.00,45),
+(48,'Medical Gloves',250.00,100),
+(49,'Surgical Mask',120.00,180),
+(50,'First Aid Kit',750.00,35);
+
+select * from medicines;
+
+-- tables 9 prescriptions_data created here 
+create table prescriptions_data(id int primary key,
+patient_id int,
+doctor_id int,
+medicine_id int,
+quantity int not null,
+constraint p_patient_id_fk foreign key(patient_id) references patients(id),
+constraint p_doctor_id_fk foreign key(doctor_id) references doctors(id),
+constraint p_medicine_id_fk foreign key(medicine_id) references medicines(id));
+
+-- 100 datas inserted here
+insert into prescriptions_data values
+(1,1,1,1,2),
+(2,2,2,2,1),
+(3,3,3,3,3),
+(4,4,4,4,2),
+(5,5,5,5,1),
+(6,6,6,6,2),
+(7,7,7,7,1),
+(8,8,8,8,2),
+(9,9,9,9,1),
+(10,10,10,10,3),
+(11,11,11,11,1),
+(12,12,12,12,2),
+(13,13,13,13,1),
+(14,14,14,14,3),
+(15,15,15,15,2),
+(16,16,16,16,1),
+(17,17,17,17,2),
+(18,18,18,18,1),
+(19,19,19,19,3),
+(20,20,20,20,2),
+(21,21,21,21,1),
+(22,22,22,22,2),
+(23,23,23,23,1),
+(24,24,24,24,3),
+(25,25,25,25,2),
+(26,26,26,26,1),
+(27,27,27,27,2),
+(28,28,28,28,1),
+(29,29,29,29,3),
+(30,30,30,30,2),
+(31,31,31,31,1),
+(32,32,32,32,2),
+(33,33,33,33,1),
+(34,34,34,34,3),
+(35,35,35,35,2),
+(36,36,36,36,1),
+(37,37,37,37,2),
+(38,38,38,38,1),
+(39,39,39,39,3),
+(40,40,40,40,2),
+(41,41,41,41,1),
+(42,42,42,42,2),
+(43,43,43,43,1),
+(44,44,44,44,3),
+(45,45,45,45,2),
+(46,46,46,46,1),
+(47,47,47,47,2),
+(48,48,48,48,1),
+(49,49,49,49,3),
+(50,50,50,50,2),
+(51,51,1,1,1),
+(52,52,2,2,2),
+(53,53,3,3,1),
+(54,54,4,4,3),
+(55,55,5,5,2),
+(56,56,6,6,1),
+(57,57,7,7,2),
+(58,58,8,8,1),
+(59,59,9,9,3),
+(60,60,10,10,2),
+(61,61,11,11,1),
+(62,62,12,12,2),
+(63,63,13,13,1),
+(64,64,14,14,3),
+(65,65,15,15,2),
+(66,66,16,16,1),
+(67,67,17,17,2),
+(68,68,18,18,1),
+(69,69,19,19,3),
+(70,70,20,20,2),
+(71,71,21,21,1),
+(72,72,22,22,2),
+(73,73,23,23,1),
+(74,74,24,24,3),
+(75,75,25,25,2),
+(76,76,26,26,1),
+(77,77,27,27,2),
+(78,78,28,28,1),
+(79,79,29,29,3),
+(80,80,30,30,2),
+(81,81,31,31,1),
+(82,82,32,32,2),
+(83,83,33,33,1),
+(84,84,34,34,3),
+(85,85,35,35,2),
+(86,86,36,36,1),
+(87,87,37,37,2),
+(88,88,38,38,1),
+(89,89,39,39,3),
+(90,90,40,40,2),
+(91,91,41,41,1),
+(92,92,42,42,2),
+(93,93,43,43,1),
+(94,94,44,44,3),
+(95,95,45,45,2),
+(96,96,46,46,1),
+(97,97,47,47,2),
+(98,98,48,48,1),
+(99,99,49,49,3),
+(100,100,50,50,2);
+
+select * from prescriptions_data;
+
+-- table 10 bills created here
+create table bills(id int primary key,
+patient_id int,
+total_amount decimal(10,2) not null,
+payment_status varchar(20) not null,
+constraint b_patient_id_fk foreign key(patient_id) references patients(id));
+
+-- 100 datas inserted here
+insert into bills values
+(1,1,2500.00,'Paid'),
+(2,2,1800.00,'Pending'),
+(3,3,3200.00,'Paid'),
+(4,4,1500.00,'Failed'),
+(5,5,4100.00,'Paid'),
+(6,6,2200.00,'Pending'),
+(7,7,5300.00,'Paid'),
+(8,8,1700.00,'Paid'),
+(9,9,2900.00,'Pending'),
+(10,10,6100.00,'Paid'),
+(11,11,2400.00,'Paid'),
+(12,12,3500.00,'Pending'),
+(13,13,4200.00,'Paid'),
+(14,14,1900.00,'Failed'),
+(15,15,2800.00,'Paid'),
+(16,16,5100.00,'Pending'),
+(17,17,3300.00,'Paid'),
+(18,18,2600.00,'Paid'),
+(19,19,4700.00,'Pending'),
+(20,20,5500.00,'Paid'),
+(21,21,2100.00,'Paid'),
+(22,22,3400.00,'Pending'),
+(23,23,6200.00,'Paid'),
+(24,24,1800.00,'Failed'),
+(25,25,3900.00,'Paid'),
+(26,26,2700.00,'Pending'),
+(27,27,4600.00,'Paid'),
+(28,28,3100.00,'Paid'),
+(29,29,5200.00,'Pending'),
+(30,30,2300.00,'Paid'),
+(31,31,4100.00,'Paid'),
+(32,32,2900.00,'Pending'),
+(33,33,3500.00,'Paid'),
+(34,34,1400.00,'Failed'),
+(35,35,4800.00,'Paid'),
+(36,36,2600.00,'Pending'),
+(37,37,5700.00,'Paid'),
+(38,38,3000.00,'Paid'),
+(39,39,4400.00,'Pending'),
+(40,40,2000.00,'Paid'),
+(41,41,3700.00,'Paid'),
+(42,42,2500.00,'Pending'),
+(43,43,6100.00,'Paid'),
+(44,44,1600.00,'Failed'),
+(45,45,4300.00,'Paid'),
+(46,46,2800.00,'Pending'),
+(47,47,5400.00,'Paid'),
+(48,48,3200.00,'Paid'),
+(49,49,4900.00,'Pending'),
+(50,50,2100.00,'Paid'),
+(51,51,2600.00,'Paid'),
+(52,52,3400.00,'Pending'),
+(53,53,4500.00,'Paid'),
+(54,54,1800.00,'Failed'),
+(55,55,5200.00,'Paid'),
+(56,56,3000.00,'Pending'),
+(57,57,6100.00,'Paid'),
+(58,58,2400.00,'Paid'),
+(59,59,3900.00,'Pending'),
+(60,60,2700.00,'Paid'),
+(61,61,4800.00,'Paid'),
+(62,62,2100.00,'Pending'),
+(63,63,5300.00,'Paid'),
+(64,64,1600.00,'Failed'),
+(65,65,4200.00,'Paid'),
+(66,66,3500.00,'Pending'),
+(67,67,6200.00,'Paid'),
+(68,68,2800.00,'Paid'),
+(69,69,4600.00,'Pending'),
+(70,70,3100.00,'Paid'),
+(71,71,5400.00,'Paid'),
+(72,72,2500.00,'Pending'),
+(73,73,3700.00,'Paid'),
+(74,74,1900.00,'Failed'),
+(75,75,5800.00,'Paid'),
+(76,76,3200.00,'Pending'),
+(77,77,4300.00,'Paid'),
+(78,78,2600.00,'Paid'),
+(79,79,5000.00,'Pending'),
+(80,80,2900.00,'Paid'),
+(81,81,6100.00,'Paid'),
+(82,82,2300.00,'Pending'),
+(83,83,4700.00,'Paid'),
+(84,84,1700.00,'Failed'),
+(85,85,3900.00,'Paid'),
+(86,86,2800.00,'Pending'),
+(87,87,5500.00,'Paid'),
+(88,88,3400.00,'Paid'),
+(89,89,4400.00,'Pending'),
+(90,90,3000.00,'Paid'),
+(91,91,6200.00,'Paid'),
+(92,92,2400.00,'Pending'),
+(93,93,5100.00,'Paid'),
+(94,94,1500.00,'Failed'),
+(95,95,4300.00,'Paid'),
+(96,96,2700.00,'Pending'),
+(97,97,5900.00,'Paid'),
+(98,98,3100.00,'Paid'),
+(99,99,4600.00,'Pending'),
+(100,100,2500.00,'Paid');
+
+select * from bills;
+
+-- question 1 show all available rooms
+select id,availability from rooms where availability = 'Available';
+select * from rooms
+
+select count(availability) from rooms where availability = 'Occupied';
+select * from rooms where availability ='Occupied';
+
+-- question 2 Find all doctors whose specialization is Cardiologist.
+select name,specialization from doctors where specialization ='Cardiologist';
+select name,specialization from doctors 
+
+-- question 3 Find count of doctors whose specialization is Pediatrics.
+select count(*) as pediatric_doctors_count from doctors where specialization = 'Pediatrician';
+select name,specialization from doctors where specialization = 'Cardiologist';
+
+-- question 4 Display all paid bills with patient name.
+select patients.name ,patients.phone,bills.payment_status from patients 
+inner join bills on patients.id = bills.patient_id where bills.payment_status ='Paid';
+
+-- question 5 display the name & phone no of the patient whose payment_status is pending .
+select patients.id ,patients.name,patients.phone, bills.payment_status from patients 
+inner join bills on patients.id = bills.patient_id where bills.payment_status ='Pending';
+
+-- question 6 display patients whose age is less than 30.
+select * from patients where age < 30;
+select name,id from patients where age < 30;
+
+ -- question 7 Find the highest bill amount.
+select max(total_amount) from bills;
+
+select p.name, b.total_amount from patients p
+inner join bills b on p.id = b.patient_id
+order by b.total_amount desc
+limit 1;
+
+-- question 8 display patient name, doctor name, and appointment status together using multiple JOINs
+select p.name as patient_name,d.name as doctor_name,a.status as appointment_status
+from appointments a
+inner join patients p on a.patient_id = p.id
+inner join doctors d on a.doctor_id = d.id;
+
+-- question 9 Find the lowest medicine price.(using subquery)
+select m.medicine_name, m.price from medicines m
+where m.price = (select min(price) from medicines);
+
+-- question 10 Find doctors having more than 8 years experience.
+select * from doctors where experience > 8;
+select count(*) from doctors where experience > 8;
+
+-- question 11 display average room charge.
+select avg(room_charge) as average_charge
+from rooms;
+
+-- question 12 display patient name and appointment date.
+select p.name, a.appointment_date from patients p
+inner join appointments a on p.id = a.patient_id;
+
+-- question 13 Find all patients admitted in ICU rooms.
+select p.name, r.room_type from patients p
+inner join admissions a on p.id = a.patient_id
+inner join rooms r on a.room_id = r.id where r.room_type = 'ICU';
+
+-- question 14 Find medicines having stock less than 100.
+select medicine_name, stock from medicines where stock < 100;
+
+-- question 15 Count total appointments for each doctor.
+select d.name as doctor_name,count(a.id) as total_appointments
+from doctors d
+inner join appointments a
+on d.id = a.doctor_id
+group by d.name;
+
+-- question 16 Display department name with number of doctors.
+select dept.name as department_name,
+       count(dd.doctor_id) as doctor_count
+from departments dept
+inner join doctor_department dd on dept.id = dd.department_id
+group by dept.name;
+
+-- question 17 Find most prescribed medicine.
+select m.medicine_name, count(p.medicine_id) as prescription_count
+from medicines m
+inner join prescriptions_data p on m.id = p.medicine_id
+group by m.medicine_name
+order by prescription_count desc
+limit 2;
+
+ -- question 18 Show doctors who never got any appointment.
+select d.name
+from doctors d
+left join appointments a on d.id = a.doctor_id
+where a.id is null;
+
+-- question 19 display the doctor name, medicine name, and the total quantity of each medicine prescribed by each doctor.
+select d.name as doctor_name, m.medicine_name,
+sum(pd.quantity) as total_quantity
+from doctors d
+inner join prescriptions_data pd on d.id = pd.doctor_id
+inner join medicines m on pd.medicine_id = m.id
+group by d.name, m.medicine_name;
+
+-- question 20 Show room type with most usage in admissions
+select r.room_type,
+count(a.room_id) as usage_count
+from rooms r
+inner join admissions a on r.id = a.room_id
+group by r.room_type
+order by usage_count desc
+limit 1;
+
+-- question 21 Show number of patients per gender
+select gender, count(*) as total_patients
+from patients
+group by gender;
+
+-- question 22 display total revenue from each payment status (Paid/Pending/Failed)
+select payment_status,
+       sum(total_amount) as total_amount
+from bills
+group by payment_status;
+
+-- question 23 Find doctors who prescribed only one type of medicine
+select d.name as doctor_name,
+min(m.medicine_name) as medicine_name
+from doctors d
+inner join prescriptions_data pd
+on d.id = pd.doctor_id
+inner join medicines m
+on pd.medicine_id = m.id
+group by d.name
+having count(distinct pd.medicine_id) = 1;
+
+-- question 24 Find patients who have never been discharged.
+select p.name, p.id
+from patients p
+inner join admissions a
+on p.id = a.patient_id
+where a.discharge_date is null;
+
+-- question 25 Find total bill amount for each patient (show patient name)
+select p.name,(select sum(b.total_amount)
+from bills b
+where b.patient_id = p.id) as total_bill
+from patients p;
+
+
+-- question 26 Find patients whose bill amount is greater than average bill amount
+select p.name, b.total_amount
+from patients p
+inner join bills b on p.id = b.patient_id
+where b.total_amount >(select avg(total_amount)from bills);
+
+-- question 27 Find doctors who handled cancelled appointments
+select distinct d.name as doctor_name,a.status
+from doctors d
+inner join appointments a
+on d.id = a.doctor_id
+where a.status = 'Cancelled';
+
+-- question 28 Find the department having maximum number of doctors
+select dept.name as department_name,
+count(dd.doctor_id) as total_doctors
+from departments dept
+inner join doctor_department dd
+on dept.id = dd.department_id
+group by dept.name
+order by total_doctors desc
+limit 1;
+
+-- question 29 Find patients who booked appointments with more than one doctor
+select p.name,
+       count(distinct a.doctor_id) as total_doctors
+from patients p
+inner join appointments a
+on p.id = a.patient_id
+group by p.name
+having count(distinct a.doctor_id) > 1;
+
+insert into appointments
+values (101,1,5,'2026-06-25','Pending');
+
+-- question 30 Find the doctor who generated the highest total bill amount from patients
+SELECT d.name AS doctor_name,
+       SUM(b.total_amount) AS total_bill_amount
+FROM doctors d
+INNER JOIN appointments a
+ON d.id = a.doctor_id
+INNER JOIN bills b
+ON a.patient_id = b.patient_id
+GROUP BY d.name
+ORDER BY total_bill_amount DESC
+LIMIT 1;
+
